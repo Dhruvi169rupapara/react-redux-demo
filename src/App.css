@@ -1,0 +1,156 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:#222;
+  color:white;
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+
+.nav a{
+  margin:0 15px;
+  text-decoration:none;
+  color:white;
+}
+
+.nav a:hover{
+  color:#f4a261;
+}
+
+.cart{
+  position:relative;
+  font-size:22px;
+  cursor:pointer;
+}
+
+.cart-count{
+  position:absolute;
+  top:-8px;
+  right:-10px;
+  background:red;
+  color:white;
+  font-size:12px;
+  padding:3px 6px;
+  border-radius:50%;
+}
+
+/* Product Grid */
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:20px;
+  padding:40px;
+}
+
+/* Product Card */
+
+.product-card{
+  background:white;
+  padding:20px;
+  border-radius:8px;
+  text-align:center;
+  box-shadow:0 3px 8px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.product-card:hover{
+  transform:translateY(-5px);
+}
+
+.product-card img{
+  width:100%;
+}
+
+.price{
+  font-size:18px;
+  font-weight:bold;
+  margin:10px 0;
+}
+
+button{
+  background:darkslategray;
+  border:none;
+  padding:10px 15px;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:darkslategray;
+}
+
+.btn-disable, .btn-disable:hover {
+  background-color: gainsboro;
+}
+
+.remove-btn, .remove-btn:hover {
+  background-color: coral;
+}
+
+.cart-container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.cart-details {
+  flex: 1;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.cart-summary {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.checkout-btn {
+  background: black;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  cursor: pointer;
+}
